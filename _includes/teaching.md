@@ -1,9 +1,4 @@
 ## Teaching & Mentorship
-**Interim Lecturer, Department of Integrative Biology, UC Berkeley**
-- Instructor of record for *Human Biological Variation* (IB35AC; ~400 students; Spring 2027)
-- Managed five graduate student instructors
-- Modified syllabus and lesson plans to center active learning and student engagement in a large lecture setting
-
 **Graduate Student Instructor, UC Berkeley**
 - Led discussion sections for *Human Biological Variation* (~80 students, Spring 2026)
 - Taught *Berkeley Connect in Computational Biology* (40 students, Fall 2023 & Spring 2024)
